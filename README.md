@@ -1,3 +1,11 @@
+<!-- ak-author -->
+<p align="center">
+  <a href="https://eng-amer-karim.vercel.app"><img src="author.png" width="88" height="88" alt="Eng. Amer Karim"></a><br>
+  <a href="https://eng-amer-karim.vercel.app"><b>Eng. Amer Karim</b> — Senior 2027 · One Day or Day One</a>
+</p>
+
+---
+
 # Neon Heart
 
 An animated neon heart: the outline draws itself, then 22 nested layers glow in, blue outside to violet to orange-pink in the centre, over a purple glow with small floating hearts. Two versions:
